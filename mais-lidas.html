@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nifrep Notícias — Mais lidas</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="mais-lidas">
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a href="index.html" class="logo"><span class="mark"></span>NIFREP <span class="suffix">NOTÍCIAS</span></a>
+      <form class="search-form" data-search-form>
+        <input type="search" data-search-input placeholder="Buscar por empresa, ativo, tema ou palavra-chave" />
+      </form>
+      <div class="header-meta">
+        <span data-header-date></span>
+        <a href="#" class="link-action" data-toast="Recurso não incluído neste protótipo.">Alertas</a>
+        <a href="#" class="link-action" data-toast="Recurso não incluído neste protótipo.">Salvos</a>
+        <div class="avatar">RA</div>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <ul class="nav-list">
+        <li><a href="index.html" data-page="home">Últimas Notícias</a></li>
+        <li><a href="index.html#trend-topics">Trend Topics (X)</a></li>
+        <li><a href="mais-lidas.html" data-page="mais-lidas">Mais Lidas</a></li>
+        <li><a href="tema.html?tema=macro" data-theme="macro">Macro</a></li>
+        <li><a href="tema.html?tema=mercados" data-theme="mercados">Mercados</a></li>
+        <li><a href="tema.html?tema=empresas" data-theme="empresas">Empresas</a></li>
+        <li><a href="tema.html?tema=energia-infra" data-theme="energia-infra">Energia &amp; Infra</a></li>
+        <li><a href="tema.html?tema=internacional" data-theme="internacional">Internacional</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <h1>Mais lidas</h1>
+      <p class="desc" style="color:var(--ink-muted); margin-top:-8px;">Ranking por leituras dentro do site.</p>
+
+      <div class="ranking-toolbar">
+        <div class="period-tabs" data-period-tabs></div>
+        <div class="pill-row">
+          <select class="sort-select" data-source-select></select>
+          <select class="sort-select" data-theme-select></select>
+        </div>
+      </div>
+
+      <table class="ranking-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Notícia</th>
+            <th>Fonte</th>
+            <th>Tema</th>
+            <th>Leituras</th>
+          </tr>
+        </thead>
+        <tbody data-ranking-body></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <a href="index.html" class="logo"><span class="mark"></span>NIFREP NOTÍCIAS</a>
+      <span>Fontes: UOL · CNN · Estadão · WSJ · NYT</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/mais-lidas.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nifrep Notícias — Últimas notícias</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a href="index.html" class="logo"><span class="mark"></span>NIFREP <span class="suffix">NOTÍCIAS</span></a>
+      <form class="search-form" data-search-form>
+        <input type="search" data-search-input placeholder="Buscar por empresa, ativo, tema ou palavra-chave" />
+      </form>
+      <div class="header-meta">
+        <span data-header-date></span>
+        <a href="#" class="link-action" data-toast="Recurso não incluído neste protótipo.">Alertas</a>
+        <a href="#" class="link-action" data-toast="Recurso não incluído neste protótipo.">Salvos</a>
+        <div class="avatar">RA</div>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <ul class="nav-list">
+        <li><a href="index.html" data-page="home">Últimas Notícias</a></li>
+        <li><a href="#trend-topics">Trend Topics (X)</a></li>
+        <li><a href="mais-lidas.html" data-page="mais-lidas">Mais Lidas</a></li>
+        <li><a href="tema.html?tema=macro" data-theme="macro">Macro</a></li>
+        <li><a href="tema.html?tema=mercados" data-theme="mercados">Mercados</a></li>
+        <li><a href="tema.html?tema=empresas" data-theme="empresas">Empresas</a></li>
+        <li><a href="tema.html?tema=energia-infra" data-theme="energia-infra">Energia &amp; Infra</a></li>
+        <li><a href="tema.html?tema=internacional" data-theme="internacional">Internacional</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="container layout">
+      <div>
+        <section class="hero">
+          <div class="hero-media">Imagem da manchete</div>
+          <div class="hero-body">
+            <div class="eyebrow">
+              <span class="source-label" data-hero-source></span>
+              <span class="tag" data-hero-theme></span>
+              <span class="timestamp" data-hero-ago></span>
+            </div>
+            <h1 data-hero-title></h1>
+            <p data-hero-summary></p>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-label">
+            <h2>Últimas notícias</h2>
+            <span class="meta">atualizado agora</span>
+          </div>
+          <ul class="news-list" data-news-list></ul>
+          <button class="load-more" data-load-more>CARREGAR MAIS</button>
+        </section>
+      </div>
+
+      <aside class="sidebar">
+        <div class="card resumo-card">
+          <h3>Resumo do dia</h3>
+          <p class="intro">Trate a cinco linhas sintetizando as notícias selecionadas no feed, com as fontes citadas ao final.</p>
+          <ul data-resumo-bullets>
+            <li class="empty">Selecione notícias na lista para gerar o resumo do dia.</li>
+          </ul>
+          <button class="btn-generate" data-generate-resumo>GERAR RESUMO · 0 SELECIONADAS</button>
+          <p class="sources-cited" data-resumo-cited></p>
+        </div>
+
+        <div class="card" id="trend-topics">
+          <h3>Trend Topics (X)</h3>
+          <ul class="rank-list" data-trend-list></ul>
+        </div>
+
+        <div class="card">
+          <h3>Mais Lidas</h3>
+          <ul class="rank-list" data-mostread-list></ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <a href="index.html" class="logo"><span class="mark"></span>NIFREP NOTÍCIAS</a>
+      <span>Fontes: UOL · CNN · Estadão · WSJ · NYT</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
